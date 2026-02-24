@@ -5,7 +5,7 @@ The system provides complete online shopping functionality including user authen
 
 ---
 
-## 🚀 Features
+##  Features
 
 ### 👤 User Module
 - User registration and login
@@ -71,11 +71,11 @@ php-ecommerce-app/
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Clone Repository
-
-```bash
+### 1️. Clone Repository
+```
 git https://github.com/BhavanaBolishetty/skincare-ecommerce.git
-2️⃣ Move Project to XAMPP
+```
+### 2️. Move Project to XAMPP
 
 Copy project folder into:
 
@@ -84,7 +84,7 @@ C:\xampp\htdocs\
 Example:
 
 C:\xampp\htdocs\php-ecommerce-app
-3️⃣ Start Server
+### 3️. Start Server
 
 Open XAMPP Control Panel and start:
 
@@ -92,12 +92,12 @@ Apache
 
 MySQL 
 
-4️⃣ Create Database
+### 4️. Create Database
 
 Open browser:
-
+```
 http://localhost/phpmyadmin
-
+```
 Create database:
 
 shop_db
@@ -105,13 +105,15 @@ shop_db
 Import file:
 
 DB/shop_db.sql
-5️⃣ Run Application
+### 5️. Run Application
 
 Open:
-
+```
 http://localhost/skincare-ecommerce/home.php
+```
 🔐 Admin Login
 
 Access admin panel:
-
+```
 http://localhost/skincare-ecommerce/admin/admin_login.php
+```
